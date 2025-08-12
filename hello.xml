@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 
 <!-- Hello from master -->
 <message>Master version</message>
+=======
+<!-- Hello from GitWork branch -->
+<message>Branch version</message>
+>>>>>>> GitWork
